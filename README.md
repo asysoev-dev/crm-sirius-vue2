@@ -1,24 +1,19 @@
-# crm-partners
+```bash
+# 1. Клонировать репозиторий
+git clone <repository-url>
+cd crm-partners
 
-## Project setup
-```
+# 2. Установить зависимости
 npm install
-```
 
-### Compiles and hot-reloads for development
-```
+# 3. Создать файл .env и указать URL сервера
+echo "VUE_APP_API_URL=http://localhost:3001" > .env
+
+# 4. Запустить JSON Server (в отдельном терминале)
+npm run mock
+
+# 5. Запустить dev-сервер (в другом терминале)
 npm run serve
-```
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+# 6. Открыть приложение
+# http://localhost:8080
